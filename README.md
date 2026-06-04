@@ -1,17 +1,136 @@
-# cubesafe
+# CubeSafe 🛰️
 
-A new Flutter project.
+Aplicativo mobile desenvolvido em Flutter para monitoramento e proteção de pequenos satélites (CubeSats) em órbita baixa terrestre (LEO).
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📋 Sobre o projeto
 
-A few resources to get you started if this is your first Flutter project:
+O CubeSafe oferece uma interface simples e funcional para operadores acompanharem a situação orbital de seus satélites, detectarem riscos de colisão com detritos espaciais e planejarem manobras de evasão quando necessário.
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+---
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🚀 Funcionalidades
+
+- Monitoramento de satélites com status de risco em tempo real
+- Simulador de risco orbital com parâmetros ajustáveis
+- Lista de alertas orbitais com filtros por nível de risco
+- Planejador de manobra de evasão
+- Busca e filtragem de satélites por nome e status
+
+---
+
+## 🗂️ Estrutura do projeto
+
+```
+lib/
+├── main.dart
+├── navigation/
+│   ├── app_routes.dart          # Nomes das rotas
+│   └── app_navigation.dart      # Geração e controle das rotas
+├── models/
+│   ├── satellite.dart           # Model do satélite + enum RiskStatus
+│   ├── orbital_alert.dart       # Model do alerta orbital
+│   └── maneuver_plan.dart       # Model do plano de manobra
+├── repository/
+│   ├── satellite_repository.dart  # Dados mockados de satélites
+│   └── alert_repository.dart      # Dados mockados de alertas
+├── screens/
+│   ├── splash_screen.dart
+│   ├── onboarding_screen.dart
+│   ├── dashboard_screen.dart
+│   ├── satellites_screen.dart
+│   ├── satellite_detail_screen.dart
+│   ├── risk_simulator_screen.dart
+│   ├── alerts_screen.dart
+│   └── maneuver_planner_screen.dart
+└── widgets/
+    ├── app_logo.dart
+    ├── cubesafe_app_bar.dart
+    ├── risk_status_chip.dart
+    ├── info_card.dart
+    ├── satellite_card.dart
+    └── alert_card.dart
+```
+
+---
+
+## 🗺️ Fluxo de navegação
+
+```
+SplashScreen
+     │
+     ▼ (automático após 3s)
+OnboardingScreen
+     │
+     ▼ (botão Começar)
+DashboardScreen
+     │
+     ├──► SatellitesScreen
+     │         │
+     │         ▼ (toque no card)
+     │    SatelliteDetailScreen
+     │         │
+     │         ├──► RiskSimulatorScreen
+     │         │
+     │         └──► ManeuverPlannerScreen
+     │
+     ├──► RiskSimulatorScreen
+     │
+     └──► AlertsScreen
+               │
+               └──► ManeuverPlannerScreen
+```
+
+---
+
+## 📱 Telas
+
+### 1. Splash Screen
+![alt text](.\assets\images\README\SplashScreen.png)
+
+---
+
+### 2. Onboarding
+![alt text](.\assets\images\README\Onboarding1.png)
+![alt text](.\assets\images\README\Onboarding2.png)
+![alt text](.\assets\images\README\Onboarding3.png)
+
+---
+
+### 3. Dashboard
+![alt text](.\assets\images\README\Dashboard.png)
+
+---
+
+### 4. Satélites
+![alt text](.\assets\images\README\Satelites.png)
+
+---
+
+### 5. Detalhe do Satélite
+![alt text](.\assets\images\README\DetalhesSatelite.png)
+
+---
+
+### 6. Simulador de Risco
+![alt text](.\assets\images\README\SimuladorRisco.png)
+
+---
+
+### 7. Alertas Orbitais
+![alt text](.\assets\images\README\Alertas.png)
+
+---
+
+### 8. Planejador de Manobra
+![alt text](.\assets\images\README\PlanejadorManobra.png)
+
+---
+
+## 👩‍💻 Grupo
+
+Desenvolvido como projeto avaliativo da disciplina de Desenvolvimento Mobile Cross-Platform com Flutter por:
+ - Graziely Tavares - RM 559111
+ - Mariana Pacheco - RM 558956
+ - Mayara Tavares - RM 559031 
