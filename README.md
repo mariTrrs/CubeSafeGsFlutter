@@ -87,44 +87,44 @@ DashboardScreen
 ## 📱 Telas
 
 ### 1. Splash Screen
-![Splash Screen](\assets\images\README\SplashScreen.png)
+![Splash Screen](assets/images/README/SplashScreen.png)
 
 ---
 
 ### 2. Onboarding
-![Onboarding 1](.\assets\images\README\Onboarding1.png)
-![Onboarding 2](.\assets\images\README\Onboarding2.png)
-![Onboarding 3](.\assets\images\README\Onboarding3.png)
+![Onboarding 1](assets/images/README/Onboarding1.png)
+![Onboarding 2](assets/images/README/Onboarding2.png)
+![Onboarding 3](assets/images/README/Onboarding3.png)
 
 ---
 
 ### 3. Dashboard
-![Dashboard](.\assets\images\README\Dashboard.png)
+![Dashboard](assets/images/README/Dashboard.png)
 
 ---
 
 ### 4. Satélites
-![Satélites](.\assets\images\README\Satelites.png)
+![Satélites](assets/images/README/Satelites.png)
 
 ---
 
 ### 5. Detalhe do Satélite
-![Detalhes do Satélite](.\assets\images\README\DetalhesSatelite.png)
+![Detalhes do Satélite](/assets/images/README/DetalhesSatelite.png)
 
 ---
 
 ### 6. Simulador de Risco
-![Simulador de Risco](.\assets\images\README\SimuladorRisco.png)
+![Simulador de Risco](assets/images/README/SimuladorRisco.png)
 
 ---
 
 ### 7. Alertas Orbitais
-![Alertas Orbitais](.\assets\images\README\Alertas.png)
+![Alertas Orbitais](assets/images/README/Alertas.png)
 
 ---
 
 ### 8. Planejador de Manobra
-![Planejador de Manobra](.\assets\images\README\PlanejadorManobra.png)
+![Planejador de Manobra](assets/images/README/PlanejadorManobra.png)
 
 ---
 
